@@ -1,0 +1,65 @@
+#aircraft-panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 290px;
+  background: lightgray;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.4);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  z-index: 10;
+  font-family: Consolas, "Courier New", monospace;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+#aircraft-panel.open {
+  transform: translateX(0);
+}
+
+.panel-header {
+  padding: 14px 16px;
+  font-weight: 700;
+  border-bottom: 1px solid lightgray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: linear-gradient(to right, #0f3c24, #1e5f6f);
+}
+
+#close-panel {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#panel-content {
+  padding: 16px;
+  font-size: 14px;
+  color: #000000
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.info-label {
+  color: #494949;
+}
+
+.info-value {
+  font-weight: 600;
+  color: #000000
+}
+
+h3{
+  margin-top:0;
+  margin-bottom:12px;
+}
+hr{
+  border:none;
+  border-top:1px solid #707070;
+  margin:12px 0;
+}
